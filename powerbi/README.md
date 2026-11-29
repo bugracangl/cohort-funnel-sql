@@ -58,11 +58,3 @@ python -m cohort_funnel.cli export-bi --db data/analytics.db --out-dir output/po
    * **Y-axis:** `kanal`
    * **X-axis:** `aktivasyon_orani_yuzde` ve `ucretli_donusum_yuzde`
 
----
-
-## 3. GitHub'a Ekleme
-
-Dashboard'unuzu tamamladıktan sonra:
-1. Dosyayı `powerbi/cohort_funnel_dashboard.pbix` olarak kaydedin.
-2. Dashboard'un tam ekran görüntüsünü `assets/powerbi_dashboard.png` olarak kaydedin.
-3. Ana [README.md](../README.md) dosyasına görseli eklediğinizde proje tam bir **SQL + Python + Power BI** portföy vitrinine dönüşür.
